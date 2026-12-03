@@ -1,5 +1,6 @@
 # Publications, newest first. Each one is listed under its research topic on the home page.
 # Optional link fields: paper, abstract, doi, code, video, slides, poster
+# Optional: image (thumbnail path, shown beside the paper), note (status line, e.g. journal extension under review)
 # topic: which research topic the paper is listed under (game-theory, driver-training, undergrad)
 
 - title: "Characterization of Modes of Human-Autonomy Team Behavior Using the Distance to Generalized Nash Equilibria in Shared Vehicle Control"
@@ -7,6 +8,7 @@
   venue: "American Control Conference (ACC)"
   year: 2026
   paper: https://ieeexplore.ieee.org/document/11616352
+  image: assets/images/tn/dNashFig.png
   topic: game-theory
 
 - title: "Towards Adaptive Driver Training: Online Estimation of Dual-Task Performance Model Parameters"
@@ -21,6 +23,8 @@
   venue: "IEEE Conference on Control Technology and Applications (CCTA)"
   year: 2025
   paper: https://ieeexplore.ieee.org/document/11151407
+  image: assets/images/tn/driverILCFig.png
+  note: "An extension of this work has been submitted to IEEE Transactions on Control Systems Technology (TCST) and is currently under review."
   topic: game-theory
 
 - title: "Characterization of Human Driving Behaviors in Shared Vehicle Control Based on Level-k Cognitive Modeling"
@@ -28,6 +32,7 @@
   venue: "American Control Conference (ACC)"
   year: 2025
   paper: https://ieeexplore.ieee.org/abstract/document/11108032
+  image: assets/images/tn/DataLibrary.png
   topic: game-theory
 
 - title: "Highly Fluorescent Copper Nanoclusters for Sensing and Bioimaging"

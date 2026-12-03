@@ -156,3 +156,17 @@ p.pub {
 .pub-title {
   font-style: italic;
 }
+
+/* Papers shown as their own rows, each with its own thumbnail */
+tr.pub-row td {
+  padding-top: 0.5%;
+  padding-bottom: 0.5%;
+}
+
+tr.pub-row p.pub {
+  margin: 0;
+}
+
+.pub-note {
+  color: #555;
+}

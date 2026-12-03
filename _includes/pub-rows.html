@@ -1,0 +1,16 @@
+{% comment %}
+  Emits one table row per paper whose topic matches include.topic, with the paper's
+  own image (from its "image" field in _data/publications.yml) in the thumbnail column.
+  Use inside a <table class="section">.
+{% endcomment %}
+{% assign pubs = site.data.publications | where: "topic", include.topic %}
+{% for pub in pubs %}
+<tr class="pub-row">
+  <td class="thumb">
+    {% if pub.image %}<img src="{{ pub.image }}" alt="Figure from {{ pub.title | escape }}">{% endif %}
+  </td>
+  <td class="desc">
+    {% include pub.html pub=pub %}
+  </td>
+</tr>
+{% endfor %}
